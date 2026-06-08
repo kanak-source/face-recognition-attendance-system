@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LEFT -->
+  <div class="sidebar-left">
+    <h2>Students</h2>
+
+    <img src="../Students/gaurav.png">
+    <p>Gaurav</p>
+
+    <img src="../Students/lavanya.png">
+    <p>Lavanya</p>
+
+    <img src="../Students/kanak_shree.png">
+    <p>Kanak Shree</p>
+
+    <img src="../Students/anjali.png">
+    <p>Anjali</p>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <h1>Face Recognition</h1>
+    <video id="video" autoplay muted playsinline></video>
+    <div id="status">Waiting...</div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="sidebar-right">
+
+    <div class="box">
+      <h3>Live Status</h3>
+      <p id="name">-</p>
+      <p id="match">-</p>
+      <p id="attendance">-</p>
+    </div>
+
+    <div class="box">
+      <h3>Attendance Log</h3>
+      <div id="attendanceList"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

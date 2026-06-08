@@ -1,0 +1,15 @@
+venv/
+venv310/
+.venv/
+
+__pycache__/
+*.pyc
+
+*.class
+
+attendance.csv
+attendance.txt
+
+Archive.zip
+
+.DS_Store
